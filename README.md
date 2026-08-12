@@ -1,3 +1,6 @@
+
+
+```markdown
 # MOBI-FREE 🚴
 
 一个基于 Web Bluetooth API 的椭圆机控制台，支持多种蓝牙协议。无需安装 App，支持 PWA，这也是一个带有后台服务的完整 Web 应用示例。
@@ -51,6 +54,9 @@ npm run dev
 ```bash
 # 构建生产版本
 npm run build
+
+# 预览构建版本
+npm run preview
 ```
 
 ## 部署
@@ -90,3 +96,4 @@ QQ 群：1073767295
 ## 许可证
 
 MIT License
+```
